@@ -111,6 +111,31 @@ A graph-powered blood discovery platform that finds nearby blood banks and donor
 
 ---
 
+## 📚 ContextIQ — AI-Powered Document Intelligence System (RAG)
+
+A full-stack document intelligence platform built using Retrieval-Augmented Generation (RAG). It allows users to upload documents, generate and store their embeddings, and ask natural-language questions based on document content using Google Gemini and PostgreSQL with pgvector.
+
+**Tech:** Java • Spring Boot • Spring AI • React • Tailwind CSS • PostgreSQL • pgvector • Google Gemini • Embeddings • RAG
+
+### Key Features
+- 🔹 Upload and process documents such as PDFs and Word files
+- 🔹 Extract document content and divide it into smaller chunks
+- 🔹 Generate vector embeddings and store them in PostgreSQL using pgvector
+- 🔹 Ask natural-language questions about uploaded documents
+- 🔹 Document-specific question answering using RAG
+- 🔹 Retrieve relevant document chunks through vector similarity search
+- 🔹 View retrieved chunks with page numbers, similarity distance, and relevance information
+- 🔹 Support for streaming and normal AI responses
+- 🔹 Document metadata management, including filename, content type, and file size
+
+<p>
+  <a href="https://github.com/sanketkumar100/ContextIQ">
+    <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+---
+
 ## 🏋️ AI-Powered Fitness Tracking System
 
 A microservices-based fitness platform that uses AI to generate personalized workout recommendations.
@@ -132,11 +157,6 @@ A microservices-based fitness platform that uses AI to generate personalized wor
     <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
   </a>
 </p>
----
-
----
-
----
 
 ---
 
