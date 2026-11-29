@@ -54,11 +54,17 @@ I'm a **Java Full Stack Developer** focused on building scalable and secure back
 
 **Spring Boot • Spring Security • Spring Data JPA • Hibernate • REST APIs • Microservices • API Gateway • Eureka**
 
+### 🤖 AI, Generative AI & RAG
+
+**Spring AI • Retrieval-Augmented Generation (RAG) • LLM Integration • Google Gemini • Ollama • Prompt Engineering • Embeddings • Vector Databases • Document Processing • Semantic Search**
+
 ### 🎨 Frontend
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,html,css,js" />
 </p>
+
+**React.js • HTML • CSS • JavaScript • Tailwind CSS**
 
 ### 🗄️ Databases
 
@@ -66,7 +72,7 @@ I'm a **Java Full Stack Developer** focused on building scalable and secure back
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
 </p>
 
-**PostgreSQL • MongoDB • MySQL • SQL Server**
+**PostgreSQL • pgvector • MongoDB • MySQL • SQL Server**
 
 ### ☁️ Cloud, DevOps & Messaging
 
@@ -76,9 +82,9 @@ I'm a **Java Full Stack Developer** focused on building scalable and secure back
 
 **Docker • Docker Compose • AWS • RabbitMQ • Git • GitHub**
 
-### 🔐 Security & AI
+### 🔐 Security & Authentication
 
-**Keycloak • OAuth2 • JWT • PKCE • Google Gemini API**
+**Keycloak • Spring Security • OAuth2 • JWT • PKCE • BCrypt**
 
 ---
 
