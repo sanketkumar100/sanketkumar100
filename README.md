@@ -218,6 +218,13 @@ A graph-powered blood discovery platform that finds nearby blood banks and donor
   />
 </a>
 
+<a href="https://github.com/sanketkumar100/ContextIQ">
+  <img
+    src="https://github-readme-stats-sanket100.vercel.app/api/pin/?username=sanketkumar100&repo=ContextIQ&theme=tokyonight&hide_border=true"
+    alt="ContextIQ"
+  />
+</a>
+
 <a href="https://github.com/sanketkumar100/AI-Powered-Fitness-Tracking-System">
   <img
     src="https://github-readme-stats-sanket100.vercel.app/api/pin/?username=sanketkumar100&repo=AI-Powered-Fitness-Tracking-System&theme=tokyonight&hide_border=true"
