@@ -128,13 +128,13 @@ A full-stack document intelligence platform built using Retrieval-Augmented Gene
 - 🔹 Support for streaming and normal AI responses
 - 🔹 Document metadata management, including filename, content type, and file size
 
-Live Demo: https://context-iq-eight.vercel.app/login
+Live Demo: https://context-iq-eight.vercel.app
 
 <p>
   <a href="https://github.com/sanketkumar100/ContextIQ">
     <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
   </a>
-  <a href="https://context-iq-eight.vercel.app/login">
+  <a href="https://context-iq-eight.vercel.app">
     <img src="https://img.shields.io/badge/Live%20Demo-Vercel-red?style=for-the-badge&logo=vercel"/>
   </a>
 </p>
