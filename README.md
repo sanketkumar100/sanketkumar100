@@ -84,33 +84,6 @@ I'm a **Java Full Stack Developer** focused on building scalable and secure back
 
 # 🚀 Featured Projects
 
-## 🩸 BloodConnect — Graph-Powered Emergency Blood Discovery
-
-A graph-powered blood discovery platform that finds nearby blood banks and donors based on blood-type compatibility and area proximity. Built using CognoDB and openCypher to model compatibility and geographic relationships as a graph.
-
-**Tech:** Java • Spring Boot • React • Vite • CognoDB • Cypher • Neo4j Java Driver • Vercel • Render
-
-### Key Features
-- 🔹 Search blood sources by blood group, area, and radius
-- 🔹 Graph-based blood-type compatibility using `COMPATIBLE_WITH` relationships
-- 🔹 Multi-hop nearby-area traversal using `NEAR` relationships
-- 🔹 Search across blood banks and donors
-- 🔹 Compatibility graph explorer
-- 🔹 Source details with availability and contact information
-- 🔹 REST API built with Spring Boot
-- 🔹 Hosted frontend and backend with CognoDB as the database
-
-<p>
-  <a href="https://github.com/sanketkumar100/bloodconnect">
-    <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
-  </a>
-  <a href="https://bloodconnect-lemon.vercel.app">
-    <img src="https://img.shields.io/badge/Live%20Demo-Vercel-red?style=for-the-badge&logo=vercel"/>
-  </a>
-</p>
-
----
-
 ## 📚 ContextIQ — AI-Powered Document Intelligence System (RAG)
 
 A full-stack document intelligence platform built using Retrieval-Augmented Generation (RAG). It allows users to upload documents, generate and store their embeddings, and ask natural-language questions based on document content using Google Gemini and PostgreSQL with pgvector.
@@ -160,6 +133,33 @@ A microservices-based fitness platform that uses AI to generate personalized wor
 <p>
   <a href="https://github.com/sanketkumar100/AI-Powered-Fitness-Tracking-System">
     <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
+  </a>
+</p>
+
+---
+
+## 🩸 BloodConnect — Graph-Powered Emergency Blood Discovery
+
+A graph-powered blood discovery platform that finds nearby blood banks and donors based on blood-type compatibility and area proximity. Built using CognoDB and openCypher to model compatibility and geographic relationships as a graph.
+
+**Tech:** Java • Spring Boot • React • Vite • CognoDB • Cypher • Neo4j Java Driver • Vercel • Render
+
+### Key Features
+- 🔹 Search blood sources by blood group, area, and radius
+- 🔹 Graph-based blood-type compatibility using `COMPATIBLE_WITH` relationships
+- 🔹 Multi-hop nearby-area traversal using `NEAR` relationships
+- 🔹 Search across blood banks and donors
+- 🔹 Compatibility graph explorer
+- 🔹 Source details with availability and contact information
+- 🔹 REST API built with Spring Boot
+- 🔹 Hosted frontend and backend with CognoDB as the database
+
+<p>
+  <a href="https://github.com/sanketkumar100/bloodconnect">
+    <img src="https://img.shields.io/badge/View%20Project-GitHub-black?style=for-the-badge&logo=github"/>
+  </a>
+  <a href="https://bloodconnect-lemon.vercel.app">
+    <img src="https://img.shields.io/badge/Live%20Demo-Vercel-red?style=for-the-badge&logo=vercel"/>
   </a>
 </p>
 
